@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "run": "https://github.com/mccode-dev/McCode/actions/runs/46825360146",
+ "run": "https://github.com/mccode-dev/McCode/actions/runs/46839030824",
  "columns": {
   "BEER": {
    "tests": 3,
@@ -9,8 +9,18 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:52",
+   "walltime": "0:00:34",
    "label": "ess_BEER_x"
+  },
+  "ESTIA": {
+   "tests": 5,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:01:35",
+   "label": "ess_ESTIA_x"
   },
   "FREIA": {
    "tests": 2,
@@ -19,7 +29,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:29",
+   "walltime": "0:00:44",
    "label": "ess_FREIA_x"
   },
   "HEIMDAL": {
@@ -29,7 +39,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:54",
+   "walltime": "0:00:40",
    "label": "ess_HEIMDAL_x"
   },
   "LOKI": {
@@ -39,7 +49,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:24",
+   "walltime": "0:00:27",
    "label": "ess_LOKI_x"
   },
   "MAGiC": {
@@ -49,7 +59,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:02:19",
+   "walltime": "0:03:09",
    "label": "ess_MAGiC_x"
   },
   "NMX": {
@@ -59,7 +69,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:27",
+   "walltime": "0:00:32",
    "label": "ess_NMX_x"
   },
   "ODIN": {
@@ -69,7 +79,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:43",
+   "walltime": "0:00:50",
    "label": "ess_ODIN_x"
   },
   "SKADI": {
@@ -79,7 +89,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:02:53",
+   "walltime": "0:02:17",
    "label": "ess_SKADI_x"
   },
   "TBL": {
@@ -89,7 +99,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:15",
+   "walltime": "0:00:12",
    "label": "ess_TBL_x"
   },
   "Template": {
@@ -99,7 +109,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:15",
+   "walltime": "0:00:49",
    "label": "ess_Template_x"
   }
  }

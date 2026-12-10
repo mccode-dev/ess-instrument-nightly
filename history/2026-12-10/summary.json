@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "run": "https://github.com/mccode-dev/McCode/actions/runs/48506156350",
+ "run": "https://github.com/mccode-dev/McCode/actions/runs/48533712395",
  "columns": {
   "BEER": {
    "tests": 3,
@@ -19,7 +19,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:09",
+   "walltime": "0:01:33",
    "label": "ess_ESTIA_x"
   },
   "FREIA": {
@@ -29,7 +29,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:44",
+   "walltime": "0:00:31",
    "label": "ess_FREIA_x"
   },
   "HEIMDAL": {
@@ -39,7 +39,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:54",
+   "walltime": "0:01:00",
    "label": "ess_HEIMDAL_x"
   },
   "LOKI": {
@@ -49,7 +49,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:36",
+   "walltime": "0:00:29",
    "label": "ess_LOKI_x"
   },
   "MAGiC": {
@@ -59,7 +59,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:02:21",
+   "walltime": "0:02:59",
    "label": "ess_MAGiC_x"
   },
   "NMX": {
@@ -69,7 +69,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:27",
+   "walltime": "0:00:43",
    "label": "ess_NMX_x"
   },
   "ODIN": {
@@ -79,7 +79,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:40",
+   "walltime": "0:00:54",
    "label": "ess_ODIN_x"
   },
   "SKADI": {
@@ -89,7 +89,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:02:20",
+   "walltime": "0:02:21",
    "label": "ess_SKADI_x"
   },
   "TBL": {
@@ -112,7 +112,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:11",
+   "walltime": "0:01:04",
    "label": "ess_Template_x"
   }
  }

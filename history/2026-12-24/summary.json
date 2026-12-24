@@ -9,7 +9,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:44",
+   "walltime": "0:00:56",
    "label": "ess_BEER_x"
   },
   "CSPEC": {
@@ -29,7 +29,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:22",
+   "walltime": "0:00:18",
    "label": "ess_DREAM_x"
   },
   "ESTIA": {
@@ -39,7 +39,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:59",
+   "walltime": "0:01:34",
    "label": "ess_ESTIA_x"
   },
   "FREIA": {
@@ -49,7 +49,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:36",
+   "walltime": "0:00:35",
    "label": "ess_FREIA_x"
   },
   "HEIMDAL": {
@@ -59,7 +59,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:16",
+   "walltime": "0:01:04",
    "label": "ess_HEIMDAL_x"
   },
   "LOKI": {
@@ -69,7 +69,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:44",
+   "walltime": "0:00:34",
    "label": "ess_LOKI_x"
   },
   "MAGiC": {
@@ -79,7 +79,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:02:55",
+   "walltime": "0:02:33",
    "label": "ess_MAGiC_x"
   },
   "NMX": {
@@ -89,7 +89,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:37",
+   "walltime": "0:00:36",
    "label": "ess_NMX_x"
   },
   "ODIN": {
@@ -99,7 +99,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:00",
+   "walltime": "0:00:45",
    "label": "ess_ODIN_x"
   },
   "SKADI": {
@@ -109,7 +109,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:02:34",
+   "walltime": "0:02:23",
    "label": "ess_SKADI_x"
   },
   "T-REX": {
@@ -119,7 +119,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:07:04",
+   "walltime": "0:07:16",
    "label": "ess_T-REX_x"
   },
   "TBL": {
@@ -129,7 +129,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:00:18",
+   "walltime": "0:00:15",
    "label": "ess_TBL_x"
   },
   "Template": {
@@ -139,7 +139,7 @@
    "run_err": 0,
    "value_off": 0,
    "failed": [],
-   "walltime": "0:01:30",
+   "walltime": "0:01:11",
    "label": "ess_Template_x"
   }
  }

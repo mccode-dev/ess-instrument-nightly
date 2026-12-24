@@ -23,15 +23,13 @@
    "label": "ess_CSPEC_x"
   },
   "DREAM": {
-   "tests": 1,
+   "tests": 3,
    "no_test": 0,
-   "compile_err": 1,
+   "compile_err": 0,
    "run_err": 0,
    "value_off": 0,
-   "failed": [
-    "runci"
-   ],
-   "walltime": null,
+   "failed": [],
+   "walltime": "0:00:22",
    "label": "ess_DREAM_x"
   },
   "ESTIA": {

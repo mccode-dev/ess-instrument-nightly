@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-25",
+ "run": "https://github.com/mccode-dev/McCode/actions/runs/51713941028",
+ "columns": {
+  "BEER": {
+   "tests": 4,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:47",
+   "label": "ess_BEER_x"
+  },
+  "CSPEC": {
+   "tests": 2,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:20",
+   "label": "ess_CSPEC_x"
+  },
+  "DREAM": {
+   "tests": 3,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:19",
+   "label": "ess_DREAM_x"
+  },
+  "ESTIA": {
+   "tests": 6,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:01:52",
+   "label": "ess_ESTIA_x"
+  },
+  "FREIA": {
+   "tests": 3,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:36",
+   "label": "ess_FREIA_x"
+  },
+  "HEIMDAL": {
+   "tests": 4,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:01:16",
+   "label": "ess_HEIMDAL_x"
+  },
+  "LOKI": {
+   "tests": 6,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:42",
+   "label": "ess_LOKI_x"
+  },
+  "MAGiC": {
+   "tests": 3,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:02:02",
+   "label": "ess_MAGiC_x"
+  },
+  "NMX": {
+   "tests": 3,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:39",
+   "label": "ess_NMX_x"
+  },
+  "ODIN": {
+   "tests": 5,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:01:03",
+   "label": "ess_ODIN_x"
+  },
+  "SKADI": {
+   "tests": 4,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:02:57",
+   "label": "ess_SKADI_x"
+  },
+  "T-REX": {
+   "tests": 5,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:07:14",
+   "label": "ess_T-REX_x"
+  },
+  "TBL": {
+   "tests": 2,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:14",
+   "label": "ess_TBL_x"
+  },
+  "Template": {
+   "tests": 5,
+   "no_test": 0,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 0,
+   "failed": [],
+   "walltime": "0:00:53",
+   "label": "ess_Template_x"
+  }
+ }
+}
